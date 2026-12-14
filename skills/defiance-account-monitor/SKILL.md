@@ -15,10 +15,10 @@ Use this skill when inspecting a user's live portfolio, active strategy runs, ve
   - `view: "dee_state"`: Current Dee autotrade status and active plan.
   - `view: "dee_runs"`, `dee_run_trades`, `dee_run_events`: Historical Dee runs and fill logs.
 - `defiance_studio_account`:
-  - `view: "hosted_agents"`: Active hosted runs, budgets, realized/unrealized P&L, and wallet balances.
-  - `view: "live_status"`: Configured execution venues and pod regions.
-  - `view: "live_positions"`: Current open positions across connected venues.
-  - `view: "eod_reviews"`, `data_health`, `return_status`, `mm_run_status`, `tested`.
+  - `view: "runs_and_trades"` (optional `strategyId`): All active and recent hosted runs with trade logs (`audit_log`), open venue positions, Flagship Vault fleet trades, and EOD reviews in one call.
+  - `view: "my_published"`: All of your own published Marketplace strategies, including private FlowGraphs so your agent can inspect and improve them (requires a `Trade` scope API key).
+  - `view: "shelf"` / `view: "workspace"` / `view: "tested_list"`: Saved Studio drafts, versions, and backtested results.
+  - `view: "live_status"`, `view: "live_positions"`, `view: "autonomous_status"`, `view: "eod_reviews"`, `view: "data_health"`, `view: "return_status"`, `view: "mm_run_status"`.
 - `defiance_dee_chat`: Ask Dee a question or request a plan proposal (read-only; never executes automatically).
 - `defiance_dee_replay`: Simulate what a proposed Dee plan would have returned over the last 24 hours of recorded prices.
 

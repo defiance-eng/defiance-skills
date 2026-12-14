@@ -41,7 +41,15 @@ claude mcp add --transport http defiance https://defiance.so/api/mcp/ \
 }
 ```
 
-### Antigravity (`~/.gemini/config/mcp_config.json`)
+### Antigravity
+
+```bash
+agy mcp add --type http \
+  -H "Authorization: Bearer 0xYOUR_API_KEY" \
+  defiance https://defiance.so/api/mcp/
+```
+
+Or add to `~/.gemini/config/mcp_config.json`:
 
 ```json
 {
@@ -50,7 +58,8 @@ claude mcp add --transport http defiance https://defiance.so/api/mcp/ \
       "serverUrl": "https://defiance.so/api/mcp/",
       "headers": {
         "Authorization": "Bearer 0xYOUR_API_KEY"
-      }
+      },
+      "timeoutSeconds": 600
     }
   }
 }
