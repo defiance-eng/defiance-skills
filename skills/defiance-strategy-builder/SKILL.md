@@ -28,7 +28,9 @@ Every Studio strategy composes cleanly out of four blocks:
    - Call `defiance_studio_backtest` with `{ flow, detail: "summary" }`.
    - Always check `executedRule` in the response before summarizing results (especially if using `prompt` mode, which maps to fixed fast-path families).
    - If the job returns `status: "queued"`, poll `defiance_studio_backtest` with `{ id }` until complete.
-5. **Check out-of-sample robustness**
+5. **Check rolling adaptability and out-of-sample robustness**
+   - Run `defiance_studio_validate_strategy` to grade rolling chronological fold consistency and Bull/Chop/Bear regime adaptability (catching single-quarter luck and recent structural decay).
+   - Run `defiance_studio_walkforward` to run broken-down rolling Train → Embargo → Test folds comparing Adaptive Walk-Forward OOS against Frozen Baseline OOS and IS-to-OOS Sharpe retention.
    - Run `defiance_studio_optimize` with `splitMode: "chronological"` (`frozen-winner-v1` holdout) to verify whether parameter gains survive strictly chronological out-of-sample testing with realistic fees and slippage.
    - Never claim profitability from an in-sample curve alone or a tiny trade sample (`closed < 10`).
 6. **Save tested results**
