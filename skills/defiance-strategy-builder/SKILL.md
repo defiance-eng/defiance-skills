@@ -29,7 +29,7 @@ Every Studio strategy composes cleanly out of four blocks:
    - Always check `executedRule` in the response before summarizing results (especially if using `prompt` mode, which maps to fixed fast-path families).
    - If the job returns `status: "queued"`, poll `defiance_studio_backtest` with `{ id }` until complete.
 5. **Check out-of-sample robustness**
-   - Run `defiance_studio_optimize` (`frozen-winner-v1` holdout) to verify whether parameter gains survive out-of-sample with realistic fees and slippage.
+   - Run `defiance_studio_optimize` with `splitMode: "chronological"` (`frozen-winner-v1` holdout) to verify whether parameter gains survive strictly chronological out-of-sample testing with realistic fees and slippage.
    - Never claim profitability from an in-sample curve alone or a tiny trade sample (`closed < 10`).
 6. **Save tested results**
    - Use `defiance_studio_tested` (`action: "save"`) or `defiance_studio_strategy` to persist promising versions to the user's account.
