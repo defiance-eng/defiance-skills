@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "defiance": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://defiance.so/api/mcp/",
+        "--header",
+        "Authorization: Bearer 0xYOUR_API_KEY"
+      ]
+    }
+  }
+}

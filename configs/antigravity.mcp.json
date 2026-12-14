@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "defiance": {
+      "serverUrl": "https://defiance.so/api/mcp/",
+      "headers": {
+        "Authorization": "Bearer 0xYOUR_API_KEY"
+      }
+    }
+  }
+}

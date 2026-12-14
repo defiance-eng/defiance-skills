@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "defiance": {
+      "type": "http",
+      "url": "https://defiance.so/api/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${input:defiance_api_key}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "defiance_api_key",
+      "type": "promptString",
+      "description": "Defiance API key from defiance.so -> Settings -> API keys",
+      "password": true
+    }
+  ]
+}

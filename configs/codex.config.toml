@@ -1,0 +1,3 @@
+[mcp_servers.defiance]
+url = "https://defiance.so/api/mcp/"
+bearer_token_env_var = "DEFIANCE_API_KEY"
