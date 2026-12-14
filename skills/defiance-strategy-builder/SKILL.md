@@ -5,7 +5,7 @@ description: Build, validate, backtest, and holdout-optimize quantitative tradin
 
 # Defiance Strategy Builder & Backtesting
 
-Use this skill when designing, backtesting, or optimizing strategies on Defiance AI Studio (`https://defiance.so/api/mcp/` with an API key from **defiance.so → Settings → API keys**).
+Use this skill when designing, backtesting, or optimizing strategies on Defiance AI Studio (`https://mcp.defiance.so/mcp` with an API key from **defiance.so → Settings → API keys**).
 
 ## 4-Block FlowGraph Architecture
 

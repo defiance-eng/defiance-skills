@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "defiance": {
-      "url": "https://defiance.so/api/mcp/",
+      "url": "https://mcp.defiance.so/mcp",
       "headers": {
         "Authorization": "Bearer 0xYOUR_API_KEY"
       }

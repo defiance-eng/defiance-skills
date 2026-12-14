@@ -5,7 +5,7 @@ description: Monitor Defiance Core balances, open positions, Studio live runs, E
 
 # Defiance Account & Live Run Monitoring
 
-Use this skill when inspecting a user's live portfolio, active strategy runs, venue positions, or Dee autotrade proposals via `https://defiance.so/api/mcp/` with an authenticated API key.
+Use this skill when inspecting a user's live portfolio, active strategy runs, venue positions, or Dee autotrade proposals via `https://mcp.defiance.so/mcp` with an authenticated API key.
 
 ## Tools
 

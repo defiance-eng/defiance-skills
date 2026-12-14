@@ -5,7 +5,7 @@ description: Research crypto perps, equities, prediction markets (Polymarket & K
 
 # Defiance Market & Alt-Data Research
 
-Use this skill when researching trading ideas, checking live signals, comparing prediction markets, or auditing Defiance vaults over the hosted Defiance MCP endpoint (`https://defiance.so/api/mcp/`).
+Use this skill when researching trading ideas, checking live signals, comparing prediction markets, or auditing Defiance vaults over the hosted Defiance MCP endpoint (`https://mcp.defiance.so/mcp`).
 
 ## Available Public Tools (No API Key Required)
 

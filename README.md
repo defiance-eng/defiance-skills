@@ -7,7 +7,7 @@ No local MCP server build or `npm install` required.
 ## Hosted MCP Endpoint
 
 ```text
-https://defiance.so/api/mcp/
+https://mcp.defiance.so/mcp
 ```
 
 - **Without an API key:** 23 public read-only tools for live markets, alternative data feeds (Google Trends, Mindshare, X Social, funding, Polymarket, Kalshi, memecoin callouts), Marketplace strategies, Flagship Vault stats, and Core venue data.
@@ -20,7 +20,7 @@ Create an API key anytime at [defiance.so](https://defiance.so) in **Account men
 ### Claude Code
 
 ```bash
-claude mcp add --transport http defiance https://defiance.so/api/mcp/ \
+claude mcp add --transport http defiance https://mcp.defiance.so/mcp \
   --header "Authorization: Bearer 0xYOUR_API_KEY"
 ```
 
@@ -32,7 +32,7 @@ claude mcp add --transport http defiance https://defiance.so/api/mcp/ \
 {
   "mcpServers": {
     "defiance": {
-      "url": "https://defiance.so/api/mcp/",
+      "url": "https://mcp.defiance.so/mcp",
       "headers": {
         "Authorization": "Bearer 0xYOUR_API_KEY"
       }
@@ -46,7 +46,7 @@ claude mcp add --transport http defiance https://defiance.so/api/mcp/ \
 ```bash
 agy mcp add --type http \
   -H "Authorization: Bearer 0xYOUR_API_KEY" \
-  defiance https://defiance.so/api/mcp/
+  defiance https://mcp.defiance.so/mcp
 ```
 
 Or add to `~/.gemini/config/mcp_config.json`:
@@ -55,7 +55,7 @@ Or add to `~/.gemini/config/mcp_config.json`:
 {
   "mcpServers": {
     "defiance": {
-      "serverUrl": "https://defiance.so/api/mcp/",
+      "serverUrl": "https://mcp.defiance.so/mcp",
       "headers": {
         "Authorization": "Bearer 0xYOUR_API_KEY"
       },
@@ -69,7 +69,7 @@ Or add to `~/.gemini/config/mcp_config.json`:
 
 ```toml
 [mcp_servers.defiance]
-url = "https://defiance.so/api/mcp/"
+url = "https://mcp.defiance.so/mcp"
 bearer_token_env_var = "DEFIANCE_API_KEY"
 ```
 
@@ -80,7 +80,7 @@ bearer_token_env_var = "DEFIANCE_API_KEY"
   "servers": {
     "defiance": {
       "type": "http",
-      "url": "https://defiance.so/api/mcp/",
+      "url": "https://mcp.defiance.so/mcp",
       "headers": {
         "Authorization": "Bearer ${input:defiance_api_key}"
       }
@@ -91,7 +91,7 @@ bearer_token_env_var = "DEFIANCE_API_KEY"
 
 ### Claude Desktop & ChatGPT
 
-Add a Custom Connector / Remote MCP server with URL `https://defiance.so/api/mcp/` and your Bearer API key header. See [`configs/`](./configs) for ready-to-copy templates.
+Add a Custom Connector / Remote MCP server with URL `https://mcp.defiance.so/mcp` and your Bearer API key header. See [`configs/`](./configs) for ready-to-copy templates.
 
 ## Install Agent Skills
 

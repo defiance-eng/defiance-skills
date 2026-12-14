@@ -2,7 +2,7 @@
   "servers": {
     "defiance": {
       "type": "http",
-      "url": "https://defiance.so/api/mcp/",
+      "url": "https://mcp.defiance.so/mcp",
       "headers": {
         "Authorization": "Bearer ${input:defiance_api_key}"
       }

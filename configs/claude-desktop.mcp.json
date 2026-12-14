@@ -5,7 +5,7 @@
       "args": [
         "-y",
         "mcp-remote",
-        "https://defiance.so/api/mcp/",
+        "https://mcp.defiance.so/mcp",
         "--header",
         "Authorization: Bearer 0xYOUR_API_KEY"
       ]
