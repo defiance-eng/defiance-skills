@@ -11,7 +11,7 @@ https://mcp.defiance.so/mcp
 ```
 
 - **Without an API key:** 23 public read-only tools for live markets, alternative data feeds (Google Trends, Mindshare, X Social, funding, Polymarket, Kalshi, memecoin callouts), Marketplace strategies, Flagship Vault stats, and Core venue data.
-- **With an API key (`Authorization: Bearer 0x...`):** Unlocks all 34 tools, including historical backtesting, holdout optimization, FlowGraph validation, saved strategies, Dee research chat, and account/position reads.
+- **With an API key (`Authorization: Bearer 0x...`):** Lists 40 tools, including historical backtesting, holdout optimization, FlowGraph validation, saved strategies, Dee research chat, account/position reads, and live actions (trading and changing strategies require a Trade API key; Read keys stay read-only).
 
 Create an API key anytime at [defiance.so](https://defiance.so) in **Account menu → Settings → API keys**. API keys can never withdraw or move funds out.
 
