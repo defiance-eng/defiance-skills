@@ -98,7 +98,7 @@ Add a Custom Connector / Remote MCP server with URL `https://mcp.defiance.so/mcp
 Skills teach your coding or research agent *how* to use Defiance tools accurately (4-block FlowGraph rules, out-of-sample backtest checks, 6-decimal USDC handling, and read-only safety).
 
 ```bash
-npx skills add defiance-eng/defiance-skills
+npx skills add defiancelab/defiance-skills
 ```
 
 Or copy any folder from [`skills/`](./skills) into your agent's skills directory (`.claude/skills/`, `.cursor/skills/`, `.agents/skills/`, or `~/.gemini/config/skills/`).
